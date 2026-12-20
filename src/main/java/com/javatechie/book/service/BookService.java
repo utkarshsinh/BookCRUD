@@ -32,7 +32,7 @@ public class BookService {
     }
 
     public List<Book> getAll(){
-        return bookRepository.findAll(Sort.by("ti"));
+        return bookRepository.findAll(Sort.by("title"));
     }
 
     public List<Book> findbyName(String name){
